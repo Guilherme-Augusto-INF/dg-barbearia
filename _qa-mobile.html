@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>QA mobile DG Barbearia</title>
+<style>html,body{margin:0;padding:0;background:#fff}iframe{display:block;border:0;width:360px}</style></head>
+<body>
+<iframe id="f" src="/index.html" width="360" height="800"></iframe>
+<script>
+  var f = document.getElementById('f');
+  function fit() {
+    try { f.height = f.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) {}
+  }
+  f.addEventListener('load', function () {
+    fit();
+    setTimeout(fit, 400);
+    setTimeout(fit, 1200);
+  });
+</script>
+</body></html>
